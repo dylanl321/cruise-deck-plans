@@ -1,0 +1,28 @@
+{
+  // Cloudflare Pages + Workers configuration
+  // https://developers.cloudflare.com/pages/
+  "name": "cruise-deck-plans",
+  "pages_build_output_dir": ".svelte-kit/cloudflare",
+  "compatibility_date": "2024-12-18",
+  "compatibility_flags": ["nodejs_compat"],
+
+  // D1 Database binding
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "cruise-deck-plans-db",
+      // Replace with your actual D1 database ID after running:
+      // wrangler d1 create cruise-deck-plans-db
+      "database_id": "00000000-0000-0000-0000-000000000000",
+      "migrations_dir": "migrations"
+    }
+  ],
+
+  // R2 Bucket for storing deck plan images
+  "r2_buckets": [
+    {
+      "binding": "DECK_IMAGES",
+      "bucket_name": "cruise-deck-plan-images"
+    }
+  ]
+}
