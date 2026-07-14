@@ -13,7 +13,7 @@
       "database_name": "cruise-deck-plans-db",
       // Replace with your actual D1 database ID after running:
       // wrangler d1 create cruise-deck-plans-db
-      "database_id": "00000000-0000-0000-0000-000000000000",
+      "database_id": "2495e87f-c61c-47c1-9ce4-3bf91c11ea70",
       "migrations_dir": "migrations"
     }
   ],
